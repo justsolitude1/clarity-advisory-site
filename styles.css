@@ -18,6 +18,9 @@ body {
 }
 a { color: inherit; text-decoration: none; }
 
+/* Keep every piece of typography black across the red canvas. */
+body, body * { color: #000000 !important; }
+
 .site-header {
   position: absolute;
   z-index: 10;
